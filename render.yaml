@@ -4,10 +4,9 @@ services:
     runtime: node
     plan: free
     region: frankfurt
-    branch: 03-validation
+    branch: 04-auth
     buildCommand: npm ci
     startCommand: npm start
-    healthCheckPath: /notes
     autoDeployTrigger: commit
     envVars:
       - key: MONGO_URL

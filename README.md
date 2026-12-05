@@ -2,7 +2,7 @@
 
 Express and MongoDB server for the Node.js homework.
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/088beyourself-boop/nodejs-hw/tree/03-validation)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/088beyourself-boop/nodejs-hw/tree/04-auth)
 
 ## Run locally
 
@@ -15,6 +15,10 @@ Copy `.env.example` to `.env` if the environment file is missing.
 
 ## Endpoints
 
+- `POST /auth/register`
+- `POST /auth/login`
+- `POST /auth/refresh`
+- `POST /auth/logout`
 - `GET /notes`
 - `GET /notes/:noteId`
 - `POST /notes`
