@@ -13,7 +13,7 @@ export const updateUserAvatar = async (req, res) => {
     req.user._id,
   );
 
-  await User.findByIdAndUpdate(
+  const user = await User.findByIdAndUpdate(
     req.user._id,
     {
       avatar: uploadedImage.secure_url,
@@ -21,5 +21,5 @@ export const updateUserAvatar = async (req, res) => {
     { returnDocument: 'after' },
   );
 
-  res.status(200).json({ url: uploadedImage.secure_url });
+  res.status(200).json({ url: user.avatar });
 };
