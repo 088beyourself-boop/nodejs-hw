@@ -4,12 +4,32 @@ services:
     runtime: node
     plan: free
     region: frankfurt
-    branch: 04-auth
+    branch: 05-mail-and-img
     buildCommand: npm ci
     startCommand: npm start
     autoDeployTrigger: commit
     envVars:
       - key: MONGO_URL
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: FRONTEND_DOMAIN
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PORT
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASSWORD
+        sync: false
+      - key: SMTP_FROM
+        sync: false
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
         sync: false
       - key: NODE_VERSION
         value: 22
